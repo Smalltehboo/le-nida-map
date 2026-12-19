@@ -1,0 +1,9 @@
+[
+  { "id": "vc-downtown", "name": "Downtown Vice City", "category": "landmarks", "region": "Vice City", "x": 3250, "y": 2450, "desc": "Financial skyline and neon waterfront core." },
+  { "id": "ocean-beach", "name": "Ocean Beach Strip", "category": "landmarks", "region": "Vice Beach", "x": 3600, "y": 2350, "desc": "Art Deco hotels and boardwalk along the Atlantic." },
+  { "id": "starfish-house", "name": "Starfish Safehouse", "category": "safehouses", "region": "Vice City", "x": 3420, "y": 2220, "desc": "Starter safehouse with garage and save point." },
+  { "id": "mount-kalaga", "name": "Mount Kalaga Peak", "category": "landmarks", "region": "North Leonida", "x": 1350, "y": 3450, "desc": "Highest elevation point with scenic overlook." },
+  { "id": "port-gellhorn", "name": "Port Gellhorn Docks", "category": "shops", "region": "Kelly County", "x": 820, "y": 2150, "desc": "Industrial port town and black market hub." },
+  { "id": "grassrivers-camp", "name": "Grassrivers Airboat Dock", "category": "activities", "region": "Grassrivers", "x": 2150, "y": 1550, "desc": "Airboat races and wetland wildlife spotting." },
+  { "id": "keys-bridge-jump", "name": "Seven-Mile Bridge Jump", "category": "stunt_jumps", "region": "Leonida Keys", "x": 2300, "y": 760, "desc": "Ramp over the damaged causeway span." }
+]
